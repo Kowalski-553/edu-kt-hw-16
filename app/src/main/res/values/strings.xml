@@ -1,3 +1,36 @@
 <resources>
-    <string name="app_name">edu-kt-hw-16</string>
+    <string name="app_name">Животные</string>
+
+    <string name="screen_title">Животные</string>
+    <string name="screen_subtitle">Хищники и травоядные</string>
+
+    <string name="kind_predator">Хищник</string>
+    <string name="kind_herbivore">Травоядный</string>
+
+    <string name="empty_animals_title">Пока нет животных</string>
+    <string name="empty_animals_hint">Нажмите «+», чтобы добавить первое животное</string>
+
+    <string name="new_animal_title">Новое животное</string>
+    <string name="edit_animal_title">Редактирование животного</string>
+
+    <string name="field_name">Название животного</string>
+    <string name="field_kind">Вид</string>
+
+    <string name="action_cancel">Отменить</string>
+    <string name="action_delete">Удалить</string>
+    <string name="action_edit_animal">Редактировать животное</string>
+    <string name="action_delete_animal">Удалить животное</string>
+    <string name="action_save_animal">Сохранить животное</string>
+    <string name="action_cancel_edit">Отменить редактирование</string>
+
+    <string name="error_name_empty">Введите название животного</string>
+    <string name="error_kind_empty">Выберите вид из списка</string>
+
+    <string name="delete_animal_title">Удалить животное?</string>
+    <string name="delete_animal_message">Животное «%1$s» будет удалено из списка.</string>
+
+    <string name="message_saved">Животное сохранено</string>
+    <string name="message_deleted">Животное удалено</string>
+
+    <string name="fab_add_animal">Добавить животное</string>
 </resources>
